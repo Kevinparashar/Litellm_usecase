@@ -1,0 +1,5 @@
+# Essential packages for LiteLLM Enterprise
+litellm[enterprise]>=1.80.5
+python-dotenv>=1.2.1
+cryptography>=46.0.0
+
